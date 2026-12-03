@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:23:17.861Z",
+  "generated_at": "2026-12-03T14:11:29.466Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -217,6 +217,19 @@
       "last_pushed_at": "2026-12-01T12:23:18.209Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:1022": {
+      "kind": "problem",
+      "id": "1022",
+      "title": "L2 Normalization Along an Axis",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1022",
+      "path": "problems/1022-l2-normalization-along-an-axis",
+      "first_solved_at": "2026-12-03T14:11:31.091Z",
+      "last_pushed_at": "2026-12-03T14:11:31.091Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
