@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:29:19.151Z",
+  "generated_at": "2026-12-07T06:35:18.962Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -322,6 +322,19 @@
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-12-07T06:27:50.055Z",
       "last_pushed_at": "2026-12-07T06:27:50.055Z"
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-12-07T06:35:21.031Z",
+      "last_pushed_at": "2026-12-07T06:35:21.031Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
