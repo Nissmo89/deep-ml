@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 26 problems · 1 labs · 8 math · 4 intuition
+**40** solved · 26 problems · 1 labs · 8 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-06 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-09 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
+| [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-09 | [solution](intuition/invent-the-score-invent-the-score) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-09 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-09 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 
