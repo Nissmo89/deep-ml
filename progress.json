@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:37:45.231Z",
+  "generated_at": "2026-12-11T01:55:52.195Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -697,6 +697,17 @@
       "path": "math/0003-neural-network-derivatives",
       "first_solved_at": "2026-12-11T01:37:45.128Z",
       "last_pushed_at": "2026-12-11T01:37:45.128Z"
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2026-12-11T01:55:52.000Z",
+      "last_pushed_at": "2026-12-11T01:55:52.000Z"
     }
   }
 }
