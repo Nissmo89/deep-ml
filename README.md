@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**58** solved · 38 problems · 1 labs · 11 math · 8 intuition
+**59** solved · 38 problems · 1 labs · 11 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -77,6 +77,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-30 | [solution](intuition/running-average-average-on-the-go) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-06 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-09 | [solution](intuition/move-together-do-they-move-together) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-09 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
